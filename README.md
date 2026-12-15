@@ -1,6 +1,9 @@
 # Mass on string
 
-GTK 3 simulation of masses, springs and a pulley.
+GTK 3 simulation of masses, springs and a pulley. This was my first programming
+project, written in 2021, in the first year of my Bachelor's in Engineering Physics
+at Instituto Superior Técnico, Lisbon, for the "Programação" course, whose aim was to
+teach C.
 
 ## Requirements
 
@@ -9,14 +12,11 @@ GTK 3 simulation of masses, springs and a pulley.
 
 ## Build and run
 
+From the project folder, `mass_on_string/`:
+
 ```bash
-make        # build mass_on_string
-make run    # build if needed, then run
-make clean  # remove the binary
+make             # build mass_on_string
+./mass_on_string # run the app
+make run         # build and run
+make clean       # remove the binary
 ```
-
-Run the program from this folder, since it loads its button icons from `Imagens/` by relative path.
-
-## Display backend
-
-The program always runs through X11 (XWayland on a Wayland session). Native Wayland with fractional monitor scaling makes GTK 3 register clicks away from the cursor.
