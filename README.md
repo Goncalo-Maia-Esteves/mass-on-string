@@ -5,6 +5,8 @@ project, written in 2021, in the first year of my Bachelor's in Engineering Phys
 at Instituto Superior Técnico, Lisbon, for the "Programação" course, whose aim was to
 teach C.
 
+![The app: the mass, spring and pulley system on the left, its parameters below, and live graphs of position, velocity and pulley angle on the right](docs/screenshot.png)
+
 ## Requirements
 
 - `gcc`, `make` and `pkg-config`
